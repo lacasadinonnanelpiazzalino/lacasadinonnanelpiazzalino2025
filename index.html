@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Casa di Nonna nel Piazzalino</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<script>
+function setLang(lang){
+ document.querySelectorAll('[data-lang]').forEach(el=>{
+  el.style.display = el.dataset.lang===lang ? 'block':'none';
+ });
+}
+</script>
+</head>
+<body onload="setLang('it')">
+
+<header>
+<h1>Casa di Nonna nel Piazzalino</h1>
+<div class="lang">
+<button onclick="setLang('it')">IT</button>
+<button onclick="setLang('en')">EN</button>
+<button onclick="setLang('fr')">FR</button>
+</div>
+<a class="whatsapp" href="https://wa.me/393396616072">WhatsApp</a>
+</header>
+
+<section data-lang="it">
+<h2>Benvenuti</h2>
+<p>Siamo Lorenzo e Ilaria, con le nostre figlie Matilde e Caterina. Vi accogliamo nella casa di nostra nonna, nel cuore delle Crete Senesi.</p>
+</section>
+
+<section data-lang="en">
+<h2>Welcome</h2>
+<p>We are Lorenzo and Ilaria, with our daughters Matilde and Caterina. Welcome to our grandmother’s house in the heart of the Crete Senesi.</p>
+</section>
+
+<section data-lang="fr">
+<h2>Bienvenue</h2>
+<p>Nous sommes Lorenzo et Ilaria avec nos filles Matilde et Caterina. Bienvenue dans la maison de notre grand-mère au cœur des Crete Senesi.</p>
+</section>
+
+<section>
+<h2>Galleria</h2>
+<div class="gallery">
+
+</div>
+</section>
+
+<section>
+<h2>Dove mangiare</h2>
+<ul>
+<li>Locanda Amor Divino – sconto ospiti</li>
+<li>L’Angolo dello Sfizio – pizzeria</li>
+<li>Wine Bar Gaston</li>
+</ul>
+</section>
+
+<section>
+<h2>Mappa & Attrazioni</h2>
+<iframe src="https://www.google.com/maps/d/embed?mid=1" loading="lazy"></iframe>
+</section>
+
+<section>
+<h2>Regolamento</h2>
+<p>Check-in entro le 16:00 – Check-out entro le 10:00. Raccolta differenziata obbligatoria. Tassa di soggiorno €2/giorno.</p>
+</section>
+
+<section>
+<h2>Recensioni</h2>
+<p>Leggi le recensioni su Airbnb e Booking o lasciaci la tua!</p>
+</section>
+
+<footer>
+<p>Casa di Nonna nel Piazzalino – Asciano</p>
+</footer>
+
+</body>
+</html>
